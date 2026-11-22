@@ -2,31 +2,20 @@
 
 # Hi, I'm Zubair 👋
 
-### Building systems. Understanding what happens underneath.
+**Second-year Computer Science student at King's College London.**
 
-Computer Science student at King's College London  
-Interested in operating systems, compilers, virtual machines and networking.
+I build virtual machines, compilers and networking tools to understand how systems work from the inside. I'm particularly interested in operating systems and the trade-offs between simplicity and performance.
 
-[Email](mailto:zubairabdulmatin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cs-with-zubair/) · [Explore my repositories](https://github.com/Zubair-codes1?tab=repositories)
+Alongside my systems projects, I develop Django web applications and Python automation tools for real users and businesses.
+
+[Email](mailto:zubairabdulmatin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cs-with-zubair/) · [Repositories](https://github.com/Zubair-codes1?tab=repositories)
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-## A bit about me
-
-I'm a second-year Computer Science student at **King's College London**, with a particular interest in systems programming.
-
-I like understanding how software works beneath the abstractions, then building my own versions to put that understanding to the test. So far, that has taken me from designing a virtual machine and compiler to working with sockets, pseudo-terminals and rigid-body physics.
-
-I'm especially interested in the trade-offs behind these systems: how their design affects performance, simplicity and the experience of using them.
 
 ## Projects I've been building
 
@@ -68,6 +57,25 @@ A graphical terminal with a built-in shell, exploring how terminal interfaces co
 A 2D physics engine for modelling rigid bodies, with work on collisions, rotation and visualising their behaviour using SFML.
 
 **[Explore PhysicsEngine2D →](https://github.com/Zubair-codes1/PhysicsEngine2D)**
+
+## Beyond systems programming
+
+I also build web applications and automation tools, applying the same interest in thoughtful design to everyday problems.
+
+### 🌐 Tuition Centre Management Platform
+**Python · Django · Web development**
+
+Developing a platform for tuition centre administration, with separate roles for admins, tutors and parents. The project involves designing database models, implementing authentication and permissions, and building workflows for managing students and tutors.
+
+### 🤝 Student Grouping Tool
+**Python · Django · Team development**
+
+Working in a university team to build a tool for organising students into project groups. My contributions include database modelling, validation, tests and views for exploring allocation runs and their groups.
+
+### 🏠 Property Data Pipeline
+**Python · API integration · Automation**
+
+Built a pipeline for an estate agency to collect, clean and filter property data, then produce Excel reports. Added scheduling and caching to support recurring use.
 
 ## Currently exploring
 

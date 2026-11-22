@@ -2,13 +2,13 @@
 
 # Hi, I'm Zubair 👋
 
-**Second-year Computer Science student at King's College London.**
+**Computer Science student at King's College London**
 
-I build virtual machines, compilers and networking tools to understand how systems work from the inside. I'm particularly interested in operating systems and the trade-offs between simplicity and performance.
+[Email](mailto:zubairabdulmatin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cs-with-zubair/) · [Website](https://zubairdevfolio.netlify.app/)
 
-Alongside my systems projects, I develop Django web applications and Python automation tools for real users and businesses.
+</div>
 
-[Email](mailto:zubairabdulmatin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cs-with-zubair/) · [Repositories](https://github.com/Zubair-codes1?tab=repositories)
+## About me
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -16,6 +16,10 @@ Alongside my systems projects, I develop Django web applications and Python auto
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+I build virtual machines, compilers and networking tools to understand how systems work from the inside. I'm particularly interested in operating systems and the trade-offs between simplicity and performance.
+
+Alongside my systems projects, I develop Django web applications and Python automation tools for real users and businesses.
 
 ## Projects I've been building
 
